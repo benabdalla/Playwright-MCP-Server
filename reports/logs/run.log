@@ -1,0 +1,6 @@
+[2025-10-14T23:13:55.913Z] [requestfailed] net::ERR_ABORTED GET https://ct.pinterest.com/ct.html
+[2025-10-14T23:13:58.468Z] [requestfailed] net::ERR_ABORTED POST https://www.pinterest.com/_/_/storage_report/
+[2025-10-14T23:14:00.014Z] [console:warning] [GSI_LOGGER]: Your client application uses one of the Google One Tap prompt UI status methods that may stop functioning when FedCM becomes mandatory. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#display_moment and https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#skipped_moment
+[2025-10-14T23:14:02.758Z] [console:error] Provider's accounts list is empty.
+[2025-10-14T23:14:03.312Z] [console:error] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token.
+[2025-10-14T23:14:04.166Z] [requestfailed] net::ERR_ABORTED POST https://www.recaptcha.net/recaptcha/enterprise/clr?k=6Ldx7ZkUAAAAAF3SZ05DRL2Kdh911tCa3qFP0-0r

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "login-test",
+    "name": "Login test",
+    "elements": [
+      {
+        "id": "successful-login",
+        "name": "Successful login",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "I am on the login page \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\"",
+            "result": {
+              "status": "passed",
+              "duration": 5354000000
+            },
+            "match": {}
+          },
+          {
+            "keyword": "When ",
+            "name": "I fill \"Admin\" into \"Username\"",
+            "result": {
+              "status": "passed",
+              "duration": 3042000000
+            },
+            "match": {}
+          },
+          {
+            "keyword": "And ",
+            "name": "I fill \"admin123\" into \"Password\"",
+            "result": {
+              "status": "passed",
+              "duration": 3039000000
+            },
+            "match": {}
+          },
+          {
+            "keyword": "And ",
+            "name": "I click the \"Login\" button",
+            "result": {
+              "status": "passed",
+              "duration": 1150000000
+            },
+            "match": {}
+          },
+          {
+            "keyword": "Then ",
+            "name": "I should see text \"Dashboard\"",
+            "result": {
+              "status": "passed",
+              "duration": 590000000
+            },
+            "match": {}
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "name": "playwright-mcp-bdd-agent",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "postinstall": "playwright install",
+    "test": "node src/run.js",
+    "run:gherkin": "node src/run.js --file tests/features/example.feature",
+    "run:scenario": "node src/run.js --scenario 'Successful login'"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.47.2",
+    "playwright": "^1.47.2",
+    "minimist": "^1.2.8"
+  }
+}
